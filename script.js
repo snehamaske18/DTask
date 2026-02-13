@@ -64,7 +64,7 @@ function submitNo() {
   })
   .then(function(response) {
     console.log("SUCCESS!", response);
-    window.location.href = "yespage.html";
+    window.location.href = "nopage.html";
 }, function(error) {
     console.log("FAILED...", error);
     alert("Error: " + JSON.stringify(error));
