@@ -1,0 +1,75 @@
+/* Page Layout */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  font-family: 'Poppins', sans-serif;
+  animation: fadeIn 1s ease-in;
+}
+
+/* Glass Card */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  animation: slideUp 0.8s ease-out;
+}
+
+/* Heading */
+h1 {
+  font-size: 2.2em;
+  color: #c2185b;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Time Buttons Container */
+.time-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Time Buttons */
+.time-options button {
+  font-size: 1.1em;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(45deg, #ff758c, #ff7eb3);
+  box-shadow: 0 6px 15px rgba(255, 118, 150, 0.4);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.time-options button:hover {
+  transform: translateY(-5px) scale(1.08);
+  box-shadow: 0 10px 20px rgba(255, 118, 150, 0.6);
+}
+
+/* Click Effect */
+.time-options button:active {
+  transform: scale(0.95);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

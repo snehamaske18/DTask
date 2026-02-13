@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Note</title>
+    <link rel="stylesheet" href="note.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Any special instructions? 💌</h1>
+
+        <textarea id="note" placeholder="Want to add Anything? Any instructions?"></textarea>
+        <br><br>
+        <button onclick="submitNote()">Confirm Date 💖</button>
+    </div>
+
+    <!-- EmailJS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+
+    <script>
+        (function(){
+            emailjs.init("ToD1MfZTLEatL_qpN");  // 🔥 replace this
+        })();
+
+        function submitNote() {
+
+            let note = document.getElementById("note").value;
+            let time = localStorage.getItem("dateTime");
+
+      emailjs.send("service_zyw4oid", "template_z3c37x8", {
+    selected_time: time,
+    special_note: note,
+    response_type: "YES 💖 Date Confirmed"
+})
+
+            .then(function(response) {
+                window.location.href = "yes_page.html";
+            }, function(error) {
+                alert("Something went wrong!");
+            });
+        }
+    </script>
+
+</body>
+</html>
